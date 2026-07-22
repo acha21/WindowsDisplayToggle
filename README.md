@@ -31,6 +31,9 @@ Double-click:
 install-startup.cmd
 ```
 
+The installer copies the script to `%LOCALAPPDATA%\DisplayToggle` and creates a
+startup shortcut that launches it explicitly with AutoHotkey v2.
+
 To remove it from Windows startup, double-click:
 
 ```text
